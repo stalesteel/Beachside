@@ -76,7 +76,7 @@ Fyll inn faktiske priser (erstatt XX kr):
 ---
 
 ## Kontaktinfo (oppdater)
-- E-post: DIN@EPOST.NO
+- E-post: oliviaklommestein@gmail.com
 - Vipps-navn: [NAVN]
 - Årstall i footer: 2025
 
