@@ -76,7 +76,7 @@ Fyll inn faktiske priser (erstatt XX kr):
 ---
 
 ## Kontaktinfo (oppdater)
-- E-post: oliviaklommestein@gmail.com
+- E-post: beachside@klommestein.no
 - Vipps-navn: [NAVN]
 - Årstall i footer: 2025
 
